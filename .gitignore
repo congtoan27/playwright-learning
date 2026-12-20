@@ -1,0 +1,18 @@
+node_modules/
+playwright-report/
+report-mau/
+test-results/
+ket-qua-mau/
+blob-report/
+.env*
+*.log
+playwright/.auth/
+
+# Tài liệu lớp và lời giải lưu riêng trên máy
+/README.md
+/BAT-DAU.html
+/KE-HOACH.html
+/ke-hoach-8-tuan.md
+/phieu-manual.md
+/tham-khao/
+/mau.config.ts
